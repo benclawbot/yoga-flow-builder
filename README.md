@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<p align="center">
+  <img src="assets/yoga-flow-builder-banner.svg" alt="Yoga Flow Builder" width="100%" />
+</p>
 
-## Getting Started
+# Yoga Flow Builder
 
-First, run the development server:
+A mobile-friendly yoga sequence builder for browsing postures, assembling reusable routines, starting from templates, and practicing a selected flow in timer mode.
+
+## Features
+
+- Browse a posture library and add poses to the current routine
+- Build and reorder multi-pose yoga sequences
+- Track pose duration, order, notes, difficulty, and routine metadata
+- Save and reload routines through the routine manager
+- Start from reusable routine templates
+- Run a selected routine in a dedicated timer/practice mode
+- Responsive UI designed around library and routine views
+
+## Tech stack
+
+- Next.js 16
+- React 19 + TypeScript
+- Tailwind CSS 4
+- `dnd-kit` for sortable interactions
+- `html2canvas` and `jsPDF` for export-oriented rendering support
+- Lucide icons
+
+## Development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Production checks:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run lint
+npm run build
+npm start
+```
 
-## Learn More
+## Structure
 
-To learn more about Next.js, take a look at the following resources:
+The main application shell lives in `src/app/page.tsx`. Core UI is split into components for the posture library, routine builder, routine manager, template selector, and timer mode. Posture and routine types/data live under `src/data/`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Status
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The core posture-selection and routine-building workflow is implemented, including templates, saved routines, and timer mode.
