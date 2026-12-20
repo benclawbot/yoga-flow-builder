@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/yoga-flow-builder-banner.svg" alt="Yoga Flow Builder" width="100%" />
+  <img src="assets/project-house-research-hero.webp" alt="Yoga Flow Builder" width="100%" />
 </p>
 
 # Yoga Flow Builder
